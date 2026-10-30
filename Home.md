@@ -28,3 +28,5 @@ The library does not compare the index with HEAD, apply clean filters or line-en
 Tests cover real Git indexes, linked worktrees, empty files, same-timestamp edits, symlinks, executable modes, deleted directories, live index refresh, long paths, and malformed indexes.
 
 Licensed under GNU GPL v3. See the repository license.
+
+- [Development](Development): build, test, format, and snapshot update workflow.
